@@ -1,0 +1,30 @@
+- name: Mara Velasquez
+  role: Principal Investigator
+  focus: tactile perception and dexterous manipulation
+- name: Kenji Aramaki
+  role: Postdoctoral Researcher
+  focus: whole-body control for quadruped robots
+- name: Priya Raghunathan
+  role: Postdoctoral Researcher
+  focus: sim-to-real transfer for contact-rich manipulation
+- name: Aisha El-Sayed
+  role: PhD Student
+  focus: human-robot handover planning
+- name: Lena Ostrander
+  role: PhD Student
+  focus: visuotactile representation learning
+- name: Tomas Bergqvist
+  role: PhD Student
+  focus: legged locomotion over deformable terrain
+- name: Mei-Lin Hsu
+  role: MSc Student
+  focus: language-conditioned manipulation
+- name: Ravi Chandrasekaran
+  role: MSc Student
+  focus: grasp synthesis with tactile skins
+- name: Jonas Weiler
+  role: Research Assistant
+  focus: lab hardware and sensor calibration
+- name: Sofia Marchetti
+  role: Alumni
+  focus: soft robotic grippers

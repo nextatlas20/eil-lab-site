@@ -1,0 +1,30 @@
+- title: Quadruped Locomotion on Granular Slopes via Proprioceptive Adaptation
+  authors: Tomas Bergqvist, Kenji Aramaki, Mara Velasquez
+  venue: ICRA 2025
+  year: 2025
+  link: https://example.org/papers/quadruped-granular-slopes
+- title: Tactile-Conditioned Diffusion Policies for Contact-Rich Assembly
+  authors: Mara Velasquez, Lena Ostrander, Kenji Aramaki
+  venue: CoRL 2025
+  year: 2025
+  link: https://example.org/papers/tactile-diffusion-policies
+- title: Handover Intent Estimation from Wrist-Mounted Tactile Arrays
+  authors: Aisha El-Sayed, Priya Raghunathan, Mara Velasquez
+  venue: IROS 2024
+  year: 2024
+  link: https://example.org/papers/handover-intent-tactile
+- title: Sim-to-Real Transfer for Peg-in-Hole Assembly with Domain Randomization
+  authors: Priya Raghunathan, Ravi Chandrasekaran, Mara Velasquez
+  venue: IEEE RA-L 2024
+  year: 2024
+  link: https://example.org/papers/simtoreal-peg-in-hole
+- title: A Low-Cost Tactile Skin for Robotic Fingers
+  authors: Jonas Weiler, Mara Velasquez
+  venue: IEEE Sensors Journal 2023
+  year: 2023
+  link: https://example.org/papers/low-cost-tactile-skin
+- title: Language-Guided Grasping with Visuotactile Feedback
+  authors: Mei-Lin Hsu, Lena Ostrander, Mara Velasquez
+  venue: CoRL 2023
+  year: 2023
+  link: https://example.org/papers/language-guided-grasping
